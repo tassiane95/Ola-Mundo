@@ -1,2 +1,4 @@
-# Ola Mundo
+# Olá, Mundo!
 Primeiro Programa do curso Git e Github
+
+Repositório criado durante uma aula ao vivo!
